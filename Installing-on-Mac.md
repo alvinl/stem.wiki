@@ -25,4 +25,4 @@ Now that we have everything setup we can go ahead and download the bot.
 5. Rename the config.example.json file to config.json and edit it to your needs
   - Configuration guide here
 6. Run `node app.js` to start the bot
-7. Usage guide here
+7. To configure the bot read the configuring guide [here](https://github.com/Alvinlz/stem/wiki/Configuring-the-bot)
