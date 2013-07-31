@@ -1,8 +1,8 @@
 ```json
 {
-  "botname": "",
-  "username": "",
-  "password": "",
+  "botname": "StemBot",
+  "username": "bot username",
+  "password": "bot password",
   "admins": ["76561198042819371", "203819413413"],
   "autoAccept": true,
   "idle": true,
