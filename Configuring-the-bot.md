@@ -28,29 +28,29 @@ Example config.json
 The displayname of the bot. If left empty it will use the previous displayname.
 
 #### username
-The steam username of the bot
+The Steam username of the bot.
 
 #### password
-The steam password of the bot
+The Steam password of the bot.
 
 #### admins
 An array of 64bit user id's of people that will have admin access.
 
 #### autoAccept
-This defined weather or not the bot auto accepts friend requests. By default it is set to false.
+This defines wether or not the bot auto accepts friend requests. By default it is set to false.
 
 #### idle
-This controls idling for the bot. If set to `true`, the bot will idle the games in the `idleGames` property
+This controls idling for the bot. If set to `true` the bot will idle the games in the `idleGames` property.
 
 #### idleGames
 An array containing the Game ID's of the games the bot should idle.
-  - You can find the Game ID of a certain game by searching for the game [here](http://steamdb.info/search/)
+  - You can find the Game ID of a certain game by searching for the game [here](http://steamdb.info/search/).
 
 #### debug
-Turns debug mode on or off
+Turns debug mode on or off.
 
 #### tradeWhitelist
-Contains settings for the bot's trading whitelist
+Contains settings for the bot's trading whitelist.
 
 <table>
     <tr>
@@ -61,17 +61,17 @@ Contains settings for the bot's trading whitelist
     <tr>
         <td>enabled</td>
         <td>true / false</td>
-        <td>Turns trading whitelist on or off</td>
+        <td>Turns trading whitelist on or off.</td>
     </tr>
     <tr>
         <td>whitelist</td>
         <td>array</td>
-        <td>An array containing 64bit user id's of those that can trade the bot</td>
+        <td>An array containing 64bit user id's of those that can trade the bot.</td>
     </tr>
     <tr>
         <td>denyMessage</td>
         <td>string</td>
-        <td>A string containing a message for any user that try's to trade the bot and isn't on the whitelist</td>
+        <td>A string containing a message for any user that try's to trade the bot and isn't on the whitelist.</td>
     </tr>
 </table>
 
