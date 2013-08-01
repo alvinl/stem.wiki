@@ -3,7 +3,7 @@ This is a detailed guide on installing and configuring [Stem](https://github.com
 ## 1) Node.js
 [Stem](https://github.com/Alvinlz/stem) requires Node.js v0.10.x and above. If you already have Node.js installed you can skip this section.
 
-1. If you are running a Mac you can go ahead and download the installer from [Node.js's website](http://nodejs.org/). Just click on install to download the installer once you are on the site.
+1. If you are running a Mac you can go ahead and download the installer from [Node.js's website](http://nodejs.org/). Just click on install to download the installer.
 2. Run the installer and you'll have Node.js installed
 
 ## 2) Xcode
