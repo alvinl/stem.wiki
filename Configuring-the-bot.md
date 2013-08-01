@@ -1,4 +1,4 @@
-You can configure the bot by editing the config.json file. Below is an example of a config.json.
+Example config.json
 ```json
 {
   "botname": "StemBot",
@@ -22,29 +22,91 @@ You can configure the bot by editing the config.json file. Below is an example o
   }
 }
 ```
-Below is an explanation of what each setting does
-#### Settings with a * are required
-- `botname` will change the bot's displayname
-- `username`* the bot's steam username
-- `password`* the bot's steam password
-- `admins` is an array of 64bit user-id's for each admin
-- `autoAccept` set to `true` to auto accept friend requests
-- `idle` set this to true if you want to idle games that are in the `idleGames` array
-- `idleGames` an array of app id's of games you want to idle
-  - you can find the app id of a game you want by searching for the game [here](http://steamdb.info/search/)
-  - you can only idle games that are in your steam account
-- `debug` setting this to true will set the bot to debug mode
-- `tradeWhitelist` contains settings for a trade whitelist
-  - `enabled` set to true if you want to enable a trade whitelist
-  - `whitelist` an array of 64bit id's of people the bot will trade
-  - `denyMessage` a custom deny message if the client isn't on the whitelist
-- `scrapbank` if set to true the bot will act as a Scrapbanker
-- `timeout` set a timer for how long a trade can last, if this is empty the trade will not have a limit
-- `trade` contains settings for general trading
-  - `welcomeMsg` if this is set, the bot will say this message when a new trading session starts
-     - `%scrap` a variable that show's the bot's scrap amount
-     - `%reclaimed` a variable that show's the bot's reclaimed metal amount
-     - `%refined` a variable that show's the bot's refined metal amount
-     - `%items` a variable that show's the amount of (tradable) items in the bot
-  - `endMsg` a message to say when a trade ends with item's exchanged
-     - `%amountTraded` a variable that show's the amount of items recieved
+## Properties
+
+#### botname
+The displayname of the bot. If left empty it will use the previous displayname.
+
+#### username
+The steam username of the bot
+
+#### password
+The steam password of the bot
+
+#### admins
+An array of 64bit user id's of people that will have admin access.
+
+#### autoAccept
+This defined weather or not the bot auto accepts friend requests. By default it is set to false.
+
+#### idle
+This controls idling for the bot. If set to `true`, the bot will idle the games in the `idleGames` property
+
+#### idleGames
+An array containing the Game ID's of the games the bot should idle.
+  - You can find the Game ID of a certain game by searching for the game [here](http://steamdb.info/search/)
+
+#### debug
+Turns debug mode on or off
+
+#### tradeWhitelist
+Contains settings for the bot's trading whitelist
+
+<table>
+    <tr>
+        <th>Property</th>
+        <th>Value</th>
+        <th>Description</th>
+    </tr>
+    <tr>
+        <td>enabled</td>
+        <td>true / false</td>
+        <td>Turns trading whitelist on or off</td>
+    </tr>
+    <tr>
+        <td>whitelist</td>
+        <td>array</td>
+        <td>An array containing 64bit user id's of those that can trade the bot</td>
+    </tr>
+    <tr>
+        <td>denyMessage</td>
+        <td>string</td>
+        <td>A string containing a message for any user that try's to trade the bot and isn't on the whitelist</td>
+    </tr>
+</table>
+
+#### scrapbank
+Enable or disable scrapbanking. Set to false by default.
+
+#### timeout
+Amount of time in seconds for a trading session (admins not affected). Defaults to no time limit.
+
+#### trade
+Contains settings for trade properties.
+
+<table>
+    <tr>
+        <th>Property</th>
+        <th>Value</th>
+        <th>Description</th>
+    </tr>
+    <tr>
+        <td>welcomeMsg</td>
+        <td>string</td>
+        <td>A message the bot will say when a new trading session starts.
+            Additional variables can also be used  in this message:<br/>
+            <code>%scrap</code> amount of scrap the bot has<br/>
+            <code>%reclaimed</code> amount of reclaimed the bot has<br/>
+            <code>%refined</code> amount of refined the bot has<br/>
+            <code>%items</code> amount of tradable items the bot has
+        </td>
+    </tr>
+    <tr>
+        <td>endMsg</td>
+        <td>string</td>
+        <td>A message the bot will say when a trading session ends.
+            Additional variables can also be used  in this message:<br/>
+            <code>%amountTraded</code> amount of items received.
+        </td>
+    </tr>
+</table>
