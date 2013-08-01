@@ -19,7 +19,6 @@ Now that we have everything setup we can go ahead and download the bot.
 
 1. Open up Terminal
 2. Run `git clone https://github.com/Alvinlz/stem.git` to download the bot.
-  - You can also download the bot as a zip or tar from bot's [Github page](https://github.com/Alvinlz/stem).
 3. Run `cd stem` to go into the bot directory.
 4. Run `npm install` to install the packages the bot needs.
 5. Rename the config.example.json file to config.json and edit it to your needs
