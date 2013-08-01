@@ -17,8 +17,8 @@ You can configure the bot by editing the config.json file. Below is an example o
   "scrapbank": false,
   "timeout": 120,
   "trade": {
-    "welcomeMsg": "Hello there! I currently have %scrap scrap and %reclaimed reclaimed.",
-    "endMsg": "Thanks for trading with us!"
+    "welcomeMsg": "Hello there! I currently have %scrap scrap, %reclaimed reclaimed and %items items.",
+    "endMsg": "Thanks for trading with us! You donated %amountTraded items!"
   }
 }
 ```
@@ -45,3 +45,6 @@ Below is an explanation of what each setting does
      - `%scrap` a variable that show's the bot's scrap amount
      - `%reclaimed` a variable that show's the bot's reclaimed metal amount
      - `%refined` a variable that show's the bot's refined metal amount
+     - `%items` a variable that show's the amount of (tradable) items in the bot
+  - `endMsg` a message to say when a trade ends with item's exchanged
+     - `%amountTraded` a variable that show's the amount of items recieved
