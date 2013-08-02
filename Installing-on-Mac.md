@@ -1,4 +1,4 @@
-This is a detailed guide on installing and configuring [Stem](https://github.com/Alvinlz/stem) on Mac OS X. If any problems arise while installing feel free to [add me](http://steamcommunity.com/id/alvinlz/) on steam for help.
+This is a detailed guide on installing [Stem](https://github.com/Alvinlz/stem) on Mac OS X. If any problems arise while installing feel free to [add me](http://steamcommunity.com/id/alvinlz/) on steam for help.
 
 ## 1) Node.js
 [Stem](https://github.com/Alvinlz/stem) requires Node.js v0.10.x and above. If you already have Node.js installed you can skip this section.
