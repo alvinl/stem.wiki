@@ -1,4 +1,4 @@
-Example config.json
+Edit the config.json file to configure the bot.
 ```json
 {
   "botname": "StemBot",
