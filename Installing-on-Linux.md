@@ -19,8 +19,8 @@ Once we have Node installed we can begin setting up the bot.
 ## 3) Configuring
 Read the wiki page for [configuring the bot](https://github.com/Alvinlz/stem/wiki/Configuring-the-bot).
 
-## 4) Usage
-(coming soon)
+## 4) Commands
+Visit [this wiki page](https://github.com/Alvinlz/stem/wiki/Commands) for a list of all bot commands and what they do.
 
 # Video Guide
 (coming soon)
