@@ -1,0 +1,9 @@
+## Adding your plugin
+Edit this wiki to include your plugin following the same format as the other plugins already listed.
+
+## Plugins
+
+- [Stem Idler](https://github.com/Alvinlz/stem-idler) - Allows the bot to idles games.
+- [Stem Admin Commands](https://github.com/Alvinlz/stem-admin-commands) - A collection of commands that allow you to control your bot via messages.
+- [Stem Storage](https://github.com/Alvinlz/stem-storage) - Accepts trade offers from admins for use as a storage bot for items.
+- [Stem Friends](https://github.com/Alvinlz/stem-friends) - Allows the bot to auto accept friends or to use a whitelist. Also comes with commands to add / remove friends via messages.
