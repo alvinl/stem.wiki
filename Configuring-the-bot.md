@@ -5,6 +5,7 @@ Edit the config.json file to configure the bot.
   "username": "bot username",
   "password": "bot password",
   "admins": ["76561198042819371", "203819413413"]
+}
 ```
 ## Properties
 
