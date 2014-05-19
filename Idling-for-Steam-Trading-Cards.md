@@ -1,3 +1,6 @@
+## Outdated
+This wiki will be updated shortly to reflect the latest Stem update.
+
 This guide will show you how to idle games to get their Steam Trading Cards. The guide also assumes that you are using the latest version of Stem.
 
 ### 1) Configuring
