@@ -19,4 +19,4 @@ The Steam username of the bot.
 The Steam password of the bot.
 
 #### admins
-An array of 64bit user id's of people that will have admin access.
+An array of Steam id's of users that will have admin access.
