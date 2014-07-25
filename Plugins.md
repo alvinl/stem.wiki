@@ -8,3 +8,4 @@ Edit this wiki to include your plugin following the same format as the other plu
 - [Stem Storage](https://github.com/Alvinlz/stem-storage) - Accepts trade offers from admins for use as a storage bot for items.
 - [Stem Friends](https://github.com/Alvinlz/stem-friends) - Allows the bot to auto accept friends or to use a whitelist. Also comes with commands to add / remove friends via messages.
 - [Stem Summer Scores](https://github.com/alvinl/stem-summerscore) - Fetches team scores during the summer promo.
+- [Stem Broadcast](https://github.com/alvinl/stem-broadcast) - Broadcasts messages to people in the bots friends list. Can work in cluster (multiple bots)
