@@ -1,17 +1,16 @@
 ## Installing plugins
-To install plugins you will first need to create a file called `plugins.json` in the same folder that `config.json` is in. You will then need to install the plugin via npm or the plugin maintainers method. Then simply add the plugins name to your `plugins.json` file along with any other configuration properties for that plugin. 
+To install plugins you will need to specify which plugins you wish to load inside the `config.json` file inside a `plugins` array. You will then need to install the plugin via NPM or the plugin maintainers method. You can also disable plugins by adding their name to an array called `disabledPlugins` inside the same `config.json` file
 
 ### Example plugin install
 The following example will install [Stem Admin Commands](https://github.com/Alvinlz/stem-admin-commands) and [Stem Friends](https://github.com/Alvinlz/stem-friends)
 
 1. `$ npm install git://github.com/alvinlz/stem-admin-commands.git git://github.com/alvinlz/stem-friends.git`
-2. Edit your `plugins.json` file to look similar to the following
+2. Add the names of the plugins to the `plugins` array inside `config.json`
 ```json
 {
-  "stem-admin-commands": {},
-  "stem-friends": {
-    "autoaccept": true
-  }
+
+  "plugins": ["stem-admin-commands", "stem-friends"]
+
 }
 ```
 Start the bot and you should see that the 2 plugins have been loaded successfully. The bot will auto accept all friends requests and you should have access to the `help` command.
