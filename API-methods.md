@@ -185,3 +185,18 @@ Stem.api.addHandler('bot', 'tradeProposed', function (tradeID, steamID) {
 
 });
 ```
+
+### request()
+This is just a wrapper around the `request` module that can make authenticated requests once cookies are setup.
+
+**Arguments**
+* See [here](https://github.com/mikeal/request)
+
+**Example**
+```js
+// Fetch recently completed market transactions
+Stem.api.request('http://steamcommunity.com/market/recentcompleted', function (err, response body) {
+
+
+});
+```
