@@ -70,3 +70,28 @@ module.exports = function () {
 
 };
 ```
+
+### setupRequest(cookies)
+Sets up the request object in `Stem.api.request` with the provided cookies. This is called by Stem once the `webSession` event is emitted.
+
+**Arguments**
+* `cookies` (Array) - The cookies to use to setup the request object. These can be obtained by calling `Stem.bot.webLogOn`.
+
+**Example**
+
+`webSession` event handler
+```js
+module.exports = function (sessionID) {
+
+  var Stem = this;
+
+  // Login to Steam Community
+  Stem.bot.webLogOn(function (cookies) {
+
+    // Setup the request object in `Stem.api.request`
+    Stem.api.setupRequest(cookies);
+
+  });
+
+};
+```
