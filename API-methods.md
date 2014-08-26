@@ -1,4 +1,3 @@
-## API methods
 The following methods can be accessed via `Stem.api`
 
 #### postComment(steamID, comment, cb)
