@@ -1,6 +1,6 @@
 The following methods can be accessed via `Stem.api`
 
-#### postComment(steamID, comment, cb)
+### postComment(steamID, comment, cb)
 Posts a comment to a users Steam profile. Note that you will have to wait until the `communityReady` event has been emitted from `Stem` or the bot has been logged into the Steam Community.
 
 **Arguments**
@@ -22,7 +22,7 @@ Stem.api.postComment('76561198042819371', 'Thanks for using our service!', funct
 });
 ```
 
-#### isAdmin(steamID)
+### isAdmin(steamID)
 Returns the given SteamID's admin status as a Boolean by checking if the SteamID exists in the `admins` array in the users config.
 
 **Arguments**
@@ -36,7 +36,7 @@ Stem.api.isAdmin('76561198042819371'); // Returns true
 Stem.api.isAdmin('76561198007932547'); // Returns false
 ```
 
-#### validateSteamID(steamID)
+### validateSteamID(steamID)
 Returns true if the given steamID is a valid 64 bit SteamID and false otherwise.
 
 **Arguments**
@@ -48,7 +48,7 @@ Stem.api.validateSteamID('76561198042819371'); // Returns true
 Stem.api.validateSteamID('invalidID'); // Returns false
 ```
 
-#### validateTrade()
+### validateTrade()
 Checks if the items tracked from the trade events (`Stem.trade.eventItems`) matches the real items placed into the trade from the user (`Stem.botTrade.themAssets`). This should be called on the `ready` event to make sure there was no 'quickswitch' attempt and that the trade is valid.
 
 **Example**
