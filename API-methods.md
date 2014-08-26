@@ -10,6 +10,18 @@ Posts a comment to a users Steam profile. Note that you will have to wait until 
   * `err` (Error) - Error encountered during the process
   * `commentPosted` (Bool) - Whether or not the comment was posted. Failure can indicate that the request was not yet authenticated.
 
+**Example:**
+```js
+Stem.api.postComment('76561198042819371', 'Thanks for using our service!', function (err, commentPosted) {
+
+  if (err)
+    return Stem.log.error(err.stack);
+
+  Stem.log.info('Was comment posted:', commentPosted);
+
+});
+```
+
 #### isAdmin(steamID)
 Returns the given SteamID's admin status as a Boolean by checking if the SteamID exists in the `admins` array in the users config.
 
