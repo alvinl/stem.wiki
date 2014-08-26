@@ -35,3 +35,15 @@ Stem.config.admins = ['76561198042819371'];
 Stem.api.isAdmin('76561198042819371'); // Returns true
 Stem.api.isAdmin('76561198007932547'); // Returns false
 ```
+
+#### validateSteamID(steamID)
+Returns true if the given steamID is a valid 64 bit SteamID and false otherwise.
+
+**Arguments**
+* `steamID` (String) - SteamID to validate
+
+**Example**
+```js
+Stem.api.validateSteamID('76561198042819371'); // Returns true
+Stem.api.validateSteamID('invalidID'); // Returns false
+```
