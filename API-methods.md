@@ -118,4 +118,15 @@ Stem.api.addCommand('help', function (steamID, args) {
   return Stem.bot.sendMessage(steamID, 'No help available');
 
 });
+
+// Create a `admin help` command for admins
+Stem.api.addCommand('admin help', function (steamID, args) {
+
+  // If the user uses the command: `admin help 1 2 3`, args will be ['1', '2', '3']
+  console.dir(args);
+
+  // Respond to the person who called the command
+  return Stem.bot.sendMessage(steamID, 'No admin help available');
+
+}, true);
 ```
