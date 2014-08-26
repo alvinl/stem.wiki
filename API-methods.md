@@ -47,3 +47,26 @@ Returns true if the given steamID is a valid 64 bit SteamID and false otherwise.
 Stem.api.validateSteamID('76561198042819371'); // Returns true
 Stem.api.validateSteamID('invalidID'); // Returns false
 ```
+
+#### validateTrade()
+Checks if the items tracked from the trade events (`Stem.trade.eventItems`) matches the real items placed into the trade from the user (`Stem.botTrade.themAssets`). This should be called on the `ready` event to make sure there was no 'quickswitch' attempt and that the trade is valid.
+
+**Example**
+
+`ready` event handler
+```js
+module.exports = function () {
+
+  var Stem         = this,
+      isTradeValid = Stem.api.validateTrade();
+
+  // Items don't match up, cancel trade
+  if (!isTradeValid) {
+    
+    Stem.bot.sendMessage(Stem.trade.client, 'There was an error validating the trade, please try again.')
+    return Stem.botTrade.cancel();
+
+  }
+
+};
+```
