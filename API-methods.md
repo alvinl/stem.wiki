@@ -130,3 +130,29 @@ Stem.api.addCommand('admin help', function (steamID, args) {
 
 }, true);
 ```
+
+### addTradeCommand(command, commandHandler, commandPermission)
+This method is the same as [.addCommand](https://github.com/alvinl/stem/wiki/API-methods#addcommandcommand-commandhandler-commandpermission) with the exception that it listens for commands in the trade chat window.
+
+**Arguments**
+* `command` (String) - The command to listen for.
+* `commandHandler(steamID, args)` (Function) - The callback to use when the command is called.
+  * `steamID` (String) - The SteamID of the user who called the command.
+  * `args` (Array) - An array of arguments passed after the command
+* `commandPermission` (Bool) - Should this command be restricted to admins only.
+
+**Example**
+```js
+// Create a `help` trade command
+Stem.api.addTradeCommand('help', function (steamID, args) {
+
+  // If the user uses the command: `help 1 2 3`, args will be ['1', '2', '3']
+  console.dir(args);
+
+  // Respond to the person who called the command
+  return Stem.bot.sendMessage(steamID, 'Available commands:\n' +
+                                       'Add item <itemName>\n' + 
+                                       'Remove item <itemName>');
+
+});
+```
