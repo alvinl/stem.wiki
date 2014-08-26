@@ -1,5 +1,15 @@
 The following methods can be accessed via `Stem.api`
 
+* [`postComment`](https://github.com/alvinl/stem/wiki/API-methods#postcommentsteamid-comment-cb)
+* [`isAdmin`](https://github.com/alvinl/stem/wiki/API-methods#isadminsteamid)
+* [`validateSteamID`](https://github.com/alvinl/stem/wiki/API-methods#validatesteamidsteamid)
+* [`validateTrade`](https://github.com/alvinl/stem/wiki/API-methods#validatetrade)
+* [`setupRequest`](https://github.com/alvinl/stem/wiki/API-methods#setuprequestcookies)
+* [`addCommand`](https://github.com/alvinl/stem/wiki/API-methods#addcommandcommand-commandhandler-commandpermission)
+* [`addTradeCommand`](https://github.com/alvinl/stem/wiki/API-methods#addtradecommandcommand-commandhandler-commandpermission)
+* [`addHandler`](https://github.com/alvinl/stem/wiki/API-methods#addhandlereventtype-eventname-eventhandler)
+* [`request`](https://github.com/alvinl/stem/wiki/API-methods#request)
+
 ### postComment(steamID, comment, cb)
 Posts a comment to a users Steam profile. Note that you will have to wait until the `communityReady` event has been emitted from `Stem` or the bot has been logged into the Steam Community.
 
