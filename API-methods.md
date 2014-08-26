@@ -1,0 +1,18 @@
+## API methods
+The following methods can be accessed via `Stem.api`
+
+#### postComment(steamID, comment, cb)
+Posts a comment to a users Steam profile. Note that you will have to wait until the `communityReady` event has been emitted from `Stem` or the bot has been logged into the Steam Community.
+
+**Arguments**
+* `steamID` (String) - The SteamID of the user to post the comment to.
+* `comment` (String) - The comment to post.
+* `callback(err, commentPosted)` - Callback function
+  * `err` (Error) - Error encountered during the process
+  * `commentPosted` (Bool) - Whether or not the comment was posted. Failure can indicate that the request was not yet authenticated.
+
+#### isAdmin(steamID)
+Returns the given SteamID's admin status as a Boolean by checking if the SteamID exists in the `admins` array in the users config.
+
+**Arguments**
+* `steamID` (String) - The SteamID to check
