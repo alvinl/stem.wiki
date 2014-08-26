@@ -95,3 +95,27 @@ module.exports = function (sessionID) {
 
 };
 ```
+
+### addCommand(command, commandHandler, commandPermission)
+Adds a command that can be called by messaging the bot. The command can also be restricted to admins only.
+
+**Arguments**
+* `command` (String) - The command to listen for.
+* `commandHandler(steamID, args)` (Function) - The callback to use when the command is called.
+  * `steamID` (String) - The SteamID of the user who called the command.
+  * `args` (Array) - An array of arguments passed after the command
+* `commandPermission` (Bool) - Should this command be restricted to admins only.
+
+**Example**
+```js
+// Create a public `help` command
+Stem.api.addCommand('help', function (steamID, args) {
+
+  // If the user uses the command: `help 1 2 3`, args will be ['1', '2', '3']
+  console.dir(args);
+
+  // Respond to the person who called the command
+  return Stem.bot.sendMessage(steamID, 'No help available');
+
+});
+```
