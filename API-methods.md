@@ -156,3 +156,32 @@ Stem.api.addTradeCommand('help', function (steamID, args) {
 
 });
 ```
+
+### addHandler(eventType, eventName, eventHandler)
+This will attach a function to an event while passing `Stem` as `this`.
+
+**Event emitters**:
+* `Stem.bot` - https://github.com/seishun/node-steam#events
+* `Stem.botTrade` - https://github.com/seishun/node-steam-trade#events
+
+**Arguments**
+* `eventType` (String) - The event emitter to attach to. Can be one of the following: `bot`, `botTrade` or `stem`
+* `eventName` (String) - The event name to listen for. Event names for each module can be found on their Github repo.
+* `eventHandler` (Function) - The function that will execute when the event is emitted.
+
+**Example**
+```js
+// Attach a event listener for `Stem.bot` that listens for the `tradeProposed` event.
+Stem.api.addHandler('bot', 'tradeProposed', function (tradeID, steamID) {
+
+  // `Stem` is binded to `this`
+  var Stem = this;
+
+  // Deny trade request if user is not an admin
+  if (!Stem.api.isAdmin(steamID))
+    return Stem.bot.respondToTrade(tradeID, false);
+
+  return Stem.bot.respondToTrade(tradeID, true);
+
+});
+```
