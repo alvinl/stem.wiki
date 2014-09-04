@@ -6,18 +6,12 @@ The bot requires Node.js v0.10.x and above. There is a fantastic guide to instal
 ## 2) Stem
 Once we have Node installed we can begin setting up the bot.
 
-1. `sudo apt-get install git` we must first install git to download the bot. 
-  - The `apt-get` part can vary deepening on what linux distro you are using.
-2. `git clone https://github.com/Alvinlz/stem.git` download the bot from github
+1. `sudo apt-get install git build-essential` We'll need git and build-essential in order to clone the repo and then install its dependencies.
+2. `git clone https://github.com/alvinl/stem` clone the repo
 3. `cd stem` go into the stem folder
 4. `sudo npm install` install the needed packages for the bot
 5. Create a config file named config.json. You can use the provided config.json.example as a reference.
-6. `node app.js` to start the bot
+  - Config guide [here](https://github.com/alvinl/stem/wiki/Configuring-the-bot)
+6. Run `node bin/stem <path/to/config.json>` to start the bot
+  - Example: `node bin/stem config.json`
 7. It will most likely ask you for a Steam Auth code to input, check your email and input it into the bot.
-8. Sit back and relax as the bot start's up.
-
-## 3) Configuring
-Read the wiki page for [configuring the bot](https://github.com/Alvinlz/stem/wiki/Configuring-the-bot).
-
-## 4) Commands
-Visit [this wiki page](https://github.com/Alvinlz/stem/wiki/Commands) for a list of all bot commands and what they do.
