@@ -1,4 +1,4 @@
-This is a detailed guide on installing [Stem](https://github.com/Alvinlz/stem) on Mac OS X. If any problems arise while installing feel free to [add me](http://steamcommunity.com/id/alvinlz/) on steam for help.
+This is a detailed guide on installing [Stem](https://github.com/Alvinlz/stem) on Linux. If any problems arise while installing feel free to [add me](http://steamcommunity.com/id/alvinlz/) on steam for help.
 
 ## 1) Node.js
 The bot requires Node.js v0.10.x and above. There is a fantastic guide to installing Node.js on linux [here](https://github.com/joyent/node/wiki/Installing-Node.js-via-package-manager). Pick your linux distro and follow the instructions.
