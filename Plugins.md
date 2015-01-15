@@ -3,6 +3,7 @@ Edit this wiki to include your plugin following the same format as the other plu
 
 ## Plugins
 
+- [Price checker](https://github.com/alvinl/price-checker) - Price check items from the Steam Market.
 - [Stem Idler](https://github.com/Alvinlz/stem-idler) - Allows the bot to idles games.
 - [Stem Admin Commands](https://github.com/Alvinlz/stem-admin-commands) - A collection of commands that allow you to control your bot via messages.
 - [Stem Storage](https://github.com/Alvinlz/stem-storage) - Accepts trade offers from admins for use as a storage bot for items.
