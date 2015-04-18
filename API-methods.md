@@ -5,7 +5,7 @@ The following methods can be accessed via `Stem.api`
 * [`validateSteamID`](https://github.com/alvinl/stem/wiki/API-methods#validatesteamidsteamid)
 * [`validateTrade`](https://github.com/alvinl/stem/wiki/API-methods#validatetrade)
 * [`setupRequest`](https://github.com/alvinl/stem/wiki/API-methods#setuprequestcookies)
-* [`addCommand`](https://github.com/alvinl/stem/wiki/API-methods#addcommandcommand-commandhandler-commandpermission)
+* [`addCommand`](#addcommandcommand-commandhandler-commandoptions)
 * [`addHandler`](https://github.com/alvinl/stem/wiki/API-methods#addhandlereventtype-eventname-eventhandler)
 * [`request`](https://github.com/alvinl/stem/wiki/API-methods#request)
 
