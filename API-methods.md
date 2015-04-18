@@ -6,7 +6,6 @@ The following methods can be accessed via `Stem.api`
 * [`validateTrade`](https://github.com/alvinl/stem/wiki/API-methods#validatetrade)
 * [`setupRequest`](https://github.com/alvinl/stem/wiki/API-methods#setuprequestcookies)
 * [`addCommand`](https://github.com/alvinl/stem/wiki/API-methods#addcommandcommand-commandhandler-commandpermission)
-* [`addTradeCommand`](https://github.com/alvinl/stem/wiki/API-methods#addtradecommandcommand-commandhandler-commandpermission)
 * [`addHandler`](https://github.com/alvinl/stem/wiki/API-methods#addhandlereventtype-eventname-eventhandler)
 * [`request`](https://github.com/alvinl/stem/wiki/API-methods#request)
 
@@ -106,23 +105,29 @@ module.exports = function (sessionID) {
 };
 ```
 
-### addCommand(command, commandHandler, commandPermission)
-Adds a command that can be called by messaging the bot. The command can also be restricted to admins only.
+### addCommand(command, commandHandler, commandOptions)
+Adds a command that can be called by messaging the bot.
 
 **Arguments**
-* `command` (String) - The command to listen for.
+* `command` (Regex) - The command to listen for.
 * `commandHandler(steamID, args)` (Function) - The callback to use when the command is called.
   * `steamID` (String) - The SteamID of the user who called the command.
-  * `args` (Array) - An array of arguments passed after the command
-* `commandPermission` (Bool) - Should this command be restricted to admins only.
+  * `command` (Object) - An object with the only property being `match` which is an array of the string that matched the given command Regex.
+* `commandOptions ` (Object) - Options to pass when listening for the given Regex command.
+  - `eventType ` The event the bot will listen for this command on.
+    - `trade` - The bot will listen for the command on trade chat messages
+    - `group` - The bot will listen for the command on group chat messages
+    - `message` - The bot will listen on regular messages to it (default)
+  - `permission` Limit the command to this permission scope
+    - `admin` - Only steamID's in `stem.config.admins` will be able to call this command
+    - `normal` - Anyone can call this command (default)
 
 **Example**
 ```js
 // Create a public `help` command
-Stem.api.addCommand('help', function (steamID, args) {
+Stem.api.addCommand(/^help/, function (steamID, command) {
 
-  // If the user uses the command: `help 1 2 3`, args will be ['1', '2', '3']
-  console.dir(args);
+  console.dir(command);
 
   // Respond to the person who called the command
   return Stem.bot.sendMessage(steamID, 'No help available');
@@ -130,41 +135,14 @@ Stem.api.addCommand('help', function (steamID, args) {
 });
 
 // Create a `admin help` command for admins
-Stem.api.addCommand('admin help', function (steamID, args) {
+Stem.api.addCommand(/^admin help/, function (steamID, command) {
 
-  // If the user uses the command: `admin help 1 2 3`, args will be ['1', '2', '3']
   console.dir(args);
 
   // Respond to the person who called the command
   return Stem.bot.sendMessage(steamID, 'No admin help available');
 
-}, true);
-```
-
-### addTradeCommand(command, commandHandler, commandPermission)
-This method is the same as [.addCommand](https://github.com/alvinl/stem/wiki/API-methods#addcommandcommand-commandhandler-commandpermission) with the exception that it listens for commands in the trade chat window.
-
-**Arguments**
-* `command` (String) - The command to listen for.
-* `commandHandler(steamID, args)` (Function) - The callback to use when the command is called.
-  * `steamID` (String) - The SteamID of the user who called the command.
-  * `args` (Array) - An array of arguments passed after the command
-* `commandPermission` (Bool) - Should this command be restricted to admins only.
-
-**Example**
-```js
-// Create a `help` trade command
-Stem.api.addTradeCommand('help', function (steamID, args) {
-
-  // If the user uses the command: `help 1 2 3`, args will be ['1', '2', '3']
-  console.dir(args);
-
-  // Respond to the person who called the command
-  return Stem.bot.sendMessage(steamID, 'Available commands:\n' +
-                                       'Add item <itemName>\n' + 
-                                       'Remove item <itemName>');
-
-});
+}, { permission: 'admin' });
 ```
 
 ### addHandler(eventType, eventName, eventHandler)
